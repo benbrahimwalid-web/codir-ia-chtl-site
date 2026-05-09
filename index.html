@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>CODIR IA — CHTL × UniHA</title>
+  <meta name="description" content="Kit d'accompagnement CODIR IA — Centre Hospitalier de Tarbes-Lourdes / Hôpital Le Montaigu — UniHA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="site-header__brand">CODIR IA · CHTL × UniHA</a>
+      <nav>
+        <ul class="site-header__nav">
+          <li><a href="#programme">Programme</a></li>
+          <li><a href="#regles">Données</a></li>
+          <li><a href="#fonctions">Fonctions CODIR</a></li>
+          <li><a href="prompts.html">Prompts</a></li>
+          <li><a href="ressources.html">Ressources</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__logo"><img src="assets/img/logo-uniha.png" alt="UniHA."></div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero__inner">
+      <span class="eyebrow">Conférence CODIR · 12-13 mai 2026</span>
+      <h1 class="hero__title">Diriger avec l'IA <span class="accent">au CH&nbsp;Tarbes-Lourdes</span></h1>
+      <p class="hero__subtitle">Kit d'accompagnement du Comité de Direction du CH Tarbes-Lourdes / Hôpital Le Montaigu, en deux demi-journées : comprendre, utiliser, construire, décider.</p>
+      <div class="hero__meta">
+        <div class="hero__meta-item"><span class="hero__meta-label">Format</span><span class="hero__meta-value">2 demi-journées</span></div>
+        <div class="hero__meta-item"><span class="hero__meta-label">Public</span><span class="hero__meta-value">Direction Commune CHTL / Le Montaigu</span></div>
+        <div class="hero__meta-item"><span class="hero__meta-label">Animation</span><span class="hero__meta-value">Walid Ben Brahim — UniHA.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="programme">
+    <div class="container">
+      <header class="section-title">
+        <span class="section-title__eyebrow">Section 01</span>
+        <h2>Programme des deux demi-journées</h2>
+        <p>Une progression en deux temps : comprendre et utiliser l'IA au quotidien, puis construire son propre assistant et poser le socle institutionnel.</p>
+      </header>
+      <div class="program">
+        <div class="program__day">
+          <div class="program__day-header"><span class="program__day-tag">Jour 1 · 12 mai 2026</span><h3 class="program__day-title">Comprendre &amp; utiliser</h3></div>
+          <ol class="program__list">
+            <li class="program__item"><span class="program__num">01</span><h4>Comprendre l'IA</h4><p>Définitions, niveaux d'appropriation, restitution du questionnaire CODIR.</p></li>
+            <li class="program__item"><span class="program__num">02</span><h4>Cadre sécurité</h4><p>Risques, règles, Passeport données remis.</p></li>
+            <li class="program__item"><span class="program__num">03</span><h4>Prompting · Démos en live</h4><p>Démos sur des cas réels. Casser les représentations.</p></li>
+            <li class="program__item"><span class="program__num">04</span><h4>Postures système</h4><p>Briefer l'IA — anti-flagornerie, Prompt Creator.</p></li>
+          </ol>
+        </div>
+        <div class="program__day">
+          <div class="program__day-header"><span class="program__day-tag">Jour 2 · 13 mai 2026</span><h3 class="program__day-title">Construire &amp; décider</h3></div>
+          <ol class="program__list">
+            <li class="program__item"><span class="program__num">05</span><h4>État des lieux + RetEx UniHA</h4><p>Où en est le monde, où en est UniHA, où en êtes-vous.</p></li>
+            <li class="program__item"><span class="program__num">06</span><h4>Atelier Agent Creator</h4><p>Chacun construit son assistant. Démo, atelier, restitution.</p></li>
+            <li class="program__item"><span class="program__num">07</span><h4>Fondamentaux pour aller plus loin</h4><p>Vos 4 axes : Gouvernance · Données · Compétences · Pilotage.</p></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="regles">
+    <div class="container">
+      <header class="section-title">
+        <span class="section-title__eyebrow">Section 02</span>
+        <h2>Les 3 règles données</h2>
+        <p>Le passeport opérationnel : ce qui passe dans un outil, ce qui n'y passe jamais, et comment savoir.</p>
+      </header>
+      <div class="rules">
+        <article class="rule rule--1">
+          <div class="rule__head"><span class="rule__num">01</span><h3 class="rule__title">Zéro exception</h3></div>
+          <p class="rule__lede">Données patient, RH nominatives, contrats sensibles &mdash; <strong>jamais</strong> dans un outil grand public.</p>
+          <p class="rule__body">Aucune donnée de cette nature ne doit être saisie ou collée dans ChatGPT Free, Claude Free, Gemini grand public, Le Chat Free, ni dans tout outil non contractualisé par l'établissement.</p>
+          <p class="rule__base"><span class="rule__base-label">Base</span> L.1110-4 CSP · RGPD art. 9 et 32</p>
+        </article>
+        <article class="rule rule--2">
+          <div class="rule__head"><span class="rule__num">02</span><h3 class="rule__title">Licence Entreprise + DPA</h3></div>
+          <p class="rule__lede">Données internes non sensibles &mdash; possible sous conditions <strong>cumulatives</strong>.</p>
+          <p class="rule__body">Licence « Entreprise » ou « Team » (pas Free, pas Pro individuel), DPA signé avec le fournisseur, et option « pas d'entraînement » activée.</p>
+          <p class="rule__base"><span class="rule__base-label">Base</span> RGPD art. 28 et 32 · CEPD avis 28/2024</p>
+        </article>
+        <article class="rule rule--3">
+          <div class="rule__head"><span class="rule__num">03</span><h3 class="rule__title">Solution HDS</h3></div>
+          <p class="rule__lede">Toute donnée de santé personnelle &mdash; hébergement <strong>HDS</strong> + outil qualifié + AIPD.</p>
+          <p class="rule__body">Même partielle, une donnée de santé appelle un hébergement certifié HDS. C'est un choix d'infrastructure, pas un choix d'outil quotidien.</p>
+          <p class="rule__base"><span class="rule__base-label">Base</span> Référentiel HDS (ANS) · IA Act art. 26</p>
+        </article>
+      </div>
+      <div class="rules-doubt"><strong>En cas de doute sur la nature de la donnée :</strong> appliquer la Règle 1. Le principe de précaution prévaut toujours.</div>
+      <div class="reflex">
+        <h4 class="reflex__title">Les 3 réflexes opérationnels</h4>
+        <div class="reflex__grid">
+          <div class="reflex__step"><span class="reflex__label">Avant</span><p>Je qualifie la donnée. Patient ? RH ? Financière ? Banale ? Si doute : Règle 1.</p></div>
+          <div class="reflex__step"><span class="reflex__label">Pendant</span><p>Je choisis l'outil en fonction de la donnée &mdash; jamais l'inverse.</p></div>
+          <div class="reflex__step"><span class="reflex__label">Après</span><p>Je relis. Je journalise si sensible. Je signale tout incident au RSSI / DPO.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fonctions">
+    <div class="container">
+      <header class="section-title">
+        <span class="section-title__eyebrow">Section 03</span>
+        <h2>Vos prompts par fonction</h2>
+        <p>Treize fiches nominatives, taillées pour le périmètre réel de chaque membre de la Direction Commune CHTL / Le Montaigu.</p>
+      </header>
+
+      <a href="prompts.html#duble" class="codir-lead">
+        <span class="codir-lead__initials">CD</span>
+        <div class="codir-lead__body">
+          <span class="codir-lead__role">Directeur</span>
+          <span class="codir-lead__name">Christian Dublé</span>
+          <span class="codir-lead__usage">Prépa COPIL · Analyse stratégique CPOM</span>
+        </div>
+        <span class="codir-lead__arrow">→</span>
+      </a>
+
+      <div class="codir-grid">
+        <a href="prompts.html#ribeiro" class="codir-card">
+          <span class="codir-card__initials">AR</span>
+          <div class="codir-card__body">
+            <span class="codir-card__role">DGA &amp; Communication</span>
+            <span class="codir-card__name">Anne Ribeiro</span>
+            <span class="codir-card__usage">Éléments de langage express</span>
+          </div>
+        </a>
+        <a href="prompts.html#guegan" class="codir-card">
+          <span class="codir-card__initials">GG</span>
+          <div class="codir-card__body">
+            <span class="codir-card__role">Finances · CG · Patientèle</span>
+            <span class="codir-card__name">Gwénaël Guegan</span>
+            <span class="codir-card__usage">Décryptage de tableau de bord</span>
+          </div>
+        </a>
+        <a href="prompts.html#miramon" class="codir-card">
+          <span class="codir-card__initials">SM</span>
+          <div class="codir-card__body">
+            <span class="codir-card__role">Services Numériques</span>
+            <span class="codir-card__name">Séverine Miramon</span>
+            <span class="codir-card__usage">Cahier des charges express</span>
+          </div>
+        </a>
+        <a href="prompts.html#rh" class="codir-card">
+          <span class="codir-card__initials">AH</span>
+          <div class="codir-card__body">
+            <span class="codir-card__role">Ressources Humaines</span>
+            <span class="codir-card__name">A. Hunaut &amp; A. Peiret</span>
+            <span class="codir-card__usage">Fiche de poste FPH</span>
+          </div>
+        </a>
+        <a href="prompts.html#roques" class="codir-card">
+          <span class="codir-card__initials">JR</span>
+          <div class="codir-card__body">
+            <span class="codir-card__role">Affaires Médicales</span>
+            <span class="codir-card__name">Julie Roques</span>
+            <span class="codir-card__usage">Synthèse de candidature médicale</span>
+          </div>
+        </a>
+        <a href="prompts.html#place" class="codir-card">
+          <span class="codir-card__initials">PP</span>
+          <div class="codir-card__body">
+            <span class="codir-card__role">Logistique · Achats · Maintenance</span>
+            <span class="codir-card__name">Philippe Place</span>
+            <span class="codir-card__usage">Note de cadrage achat</span>
+          </div>
+        </a>
+        <a href="prompts.html#faroult" class="codir-card">
+          <span class="codir-card__initials">MF</span>
+          <div class="codir-card__body">
+            <span class="codir-card__role">Qualité · GDR · Relation usagers</span>
+            <span class="codir-card__name">Magali Faroult</span>
+            <span class="codir-card__usage">Analyse d'événements indésirables</span>
+          </div>
+        </a>
+        <a href="prompts.html#bustara" class="codir-card">
+          <span class="codir-card__initials">EB</span>
+          <div class="codir-card__body">
+            <span class="codir-card__role">Coordination Générale des Soins</span>
+            <span class="codir-card__name">Emma Bustara</span>
+            <span class="codir-card__usage">Synthèse retours qualité soins</span>
+          </div>
+        </a>
+        <a href="prompts.html#geriatrie" class="codir-card">
+          <span class="codir-card__initials">KG</span>
+          <div class="codir-card__body">
+            <span class="codir-card__role">Filières Gériatriques</span>
+            <span class="codir-card__name">K. Guesdon &amp; E. Peyregne</span>
+            <span class="codir-card__usage">Synthèse de dossier patient complexe</span>
+          </div>
+        </a>
+        <a href="prompts.html#lalanne" class="codir-card">
+          <span class="codir-card__initials">SL</span>
+          <div class="codir-card__body">
+            <span class="codir-card__role">Projets &amp; Innovation</span>
+            <span class="codir-card__name">Séverine Lalanne</span>
+            <span class="codir-card__usage">Fiche projet structurée</span>
+          </div>
+        </a>
+        <a href="prompts.html#sabatier" class="codir-card">
+          <span class="codir-card__initials">DS</span>
+          <div class="codir-card__body">
+            <span class="codir-card__role">Projet de Reconstruction</span>
+            <span class="codir-card__name">David Sabatier</span>
+            <span class="codir-card__usage">CR de réunion de chantier</span>
+          </div>
+        </a>
+        <a href="prompts.html#moncorger" class="codir-card">
+          <span class="codir-card__initials">JM</span>
+          <div class="codir-card__body">
+            <span class="codir-card__role">Institut de Formation</span>
+            <span class="codir-card__name">Jeanne Moncorger</span>
+            <span class="codir-card__usage">Séquence pédagogique</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <div class="site-footer__brand">UniHA.</div>
+        <p>Centrale d'achats mutualisés des hôpitaux publics français.<br>1&nbsp;400+ établissements adhérents · 8&nbsp;Mds&nbsp;€/an.</p>
+      </div>
+      <div>
+        <h4>Adresse</h4>
+        <p>UniHA<br>7 rue Jean-Marie Leclair<br>69009 Lyon</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="https://www.uniha.org">www.uniha.org</a><br><a href="mailto:contact@uniha.org">contact@uniha.org</a></p>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© UniHA 2026 — Conférence CODIR IA — CHTL · 12-13 mai 2026</span>
+      <span>Document de travail — diffusion réservée</span>
+    </div>
+  </footer>
+  <script src="assets/js/lock.js"></script>
+</body>
+</html>

@@ -1,0 +1,1619 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Prompts — CODIR IA · CHTL × UniHA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="site-header__brand">CODIR IA · CHTL × UniHA</a>
+      <nav>
+        <ul class="site-header__nav">
+          <li><a href="index.html#programme">Programme</a></li>
+          <li><a href="index.html#regles">Données</a></li>
+          <li><a href="index.html#fonctions">Fonctions CODIR</a></li>
+          <li><a href="prompts.html" class="active">Prompts</a></li>
+          <li><a href="ressources.html">Ressources</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__logo"><img src="assets/img/logo-uniha.png" alt="UniHA."></div>
+    </div>
+  </header>
+
+  <section class="prompts-hero">
+    <div class="container">
+      <span class="eyebrow">Bibliothèque de prompts</span>
+      <h1 class="prompts-hero__title">Tous les prompts <span class="accent">du kit</span></h1>
+      <p class="prompts-hero__subtitle">Cinquante-huit prompts opérationnels — sept génériques pour démarrer, vingt-six taillés pour les fonctions du CODIR CHTL, cinq postures système, sept de rédaction institutionnelle, cinq pour le pilotage collectif, plus le déroulé de l'atelier Agent Creator.</p>
+      <div class="prompts-filters" id="prompts-filters">
+        <button class="prompt-filter active" data-tag="all">Tous</button>
+        <button class="prompt-filter" data-tag="QUOTIDIEN">Quotidien</button>
+        <button class="prompt-filter" data-tag="AVANCÉ">Avancé</button>
+        <button class="prompt-filter" data-tag="SYSTÈME">Système</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="prompts-layout">
+    <aside class="prompts-nav">
+      <div class="prompts-nav__inner">
+        <span class="prompts-nav__label">Sommaire</span>
+        <ul>
+          <li><a href="#sec-demarrer"><span>Démarrer</span><span class="prompts-nav__count">7</span></a></li>
+          <li><a href="#sec-postures"><span>Postures système</span><span class="prompts-nav__count">5</span></a></li>
+          <li><a href="#sec-metier"><span>Mon métier</span><span class="prompts-nav__count">13</span></a></li>
+          <li><a href="#sec-ecrire"><span>Écrire</span><span class="prompts-nav__count">7</span></a></li>
+          <li><a href="#sec-collectif"><span>Collectif CODIR</span><span class="prompts-nav__count">5</span></a></li>
+          <li><a href="#sec-agent"><span>Atelier Agent Creator</span><span class="prompts-nav__count">8</span></a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="prompts-content">
+      <section id="sec-demarrer" class="prompts-section">
+        <header class="prompts-section__head">
+          <span class="prompts-section__eyebrow">Section</span>
+          <h2>Démarrer</h2>
+          <p>Sept prompts génériques pour casser les représentations et démarrer en confiance.</p>
+        </header>
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p0">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">1.1 — Le prompt « miroir » (reformulation multi-publics)</h3>
+          </header>
+          <p class="prompt-card__usage">montrer que l&#x27;IA adapte un même message à des publics différents — une compétence clé pour tout directeur hospitalier.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici un extrait de notre projet d&#x27;établissement :
+[COLLER L&#x27;EXTRAIT ICI]
+Reformule ce texte en trois versions distinctes :
+1. Une version destinée aux agents et soignants de l&#x27;établissement (ton mobilisateur, concret, centré sur l&#x27;impact terrain)
+2. Une version destinée aux médecins et chefs de pôle (ton factuel, centré sur l&#x27;organisation médicale et la qualité)
+3. Une version destinée aux élus locaux et usagers (ton accessible, sans jargon, centré sur le service rendu à la population)
+Pour chaque version, adapte le vocabulaire, le niveau de détail et l&#x27;angle d&#x27;accroche.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p1">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">1.2 — Le prompt « synthèse flash »</h3>
+          </header>
+          <p class="prompt-card__usage">tout directeur croule sous les documents longs. Ce prompt montre que l&#x27;IA peut extraire l&#x27;essentiel en quelques secondes.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici un document [CR de CME / rapport d&#x27;activité / note ARS / PV de réunion] :
+[COLLER LE DOCUMENT ICI]
+Produis :
+- Les 5 points clés à retenir (une phrase chacun, pas de généralités)
+- Les 3 alertes ou points de vigilance qui nécessitent une action ou une décision
+- Les éventuelles contradictions ou incohérences dans le document
+Sois factuel et précis. Si une information est manquante ou ambiguë, signale-le.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p2">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">1.3 — Le prompt « détecteur de flou »</h3>
+          </header>
+          <p class="prompt-card__usage">montrer que l&#x27;IA peut être un outil d&#x27;exigence intellectuelle. Effet garanti en session — provoque des rires et des prises de conscience.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici un texte institutionnel :
+[COLLER LE TEXTE ICI]
+Analyse ce texte avec un œil critique et identifie :
+1. Les formulations vagues qui ne disent rien de concret (du type « mettre en œuvre une démarche », « optimiser les processus », « renforcer la dynamique »)
+2. Les engagements non mesurables (pas d&#x27;indicateur, pas de calendrier, pas de responsable)
+3. Les phrases qui pourraient figurer dans n&#x27;importe quel projet d&#x27;établissement de France sans rien y changer
+Pour chaque élément identifié, propose une reformulation concrète et engageante.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p3">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">1.4 — Le prompt « et si j&#x27;avais tort ? »</h3>
+          </header>
+          <p class="prompt-card__usage">montrer que l&#x27;IA peut servir de contradicteur constructif. Particulièrement puissant pour des directeurs habitués au consensus.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici une décision que nous envisageons dans notre établissement :
+[DÉCRIRE LA DÉCISION, SON CONTEXTE ET SES OBJECTIFS]
+Joue l&#x27;avocat du diable de manière constructive :
+1. Liste les 5 meilleurs arguments CONTRE cette décision
+2. Identifie les hypothèses implicites sur lesquelles elle repose et qui pourraient être fausses
+3. Décris le scénario d&#x27;échec le plus probable si nous allons de l&#x27;avant
+4. Propose une alternative que nous n&#x27;avons probablement pas envisagée
+Ne cherche pas à me convaincre que c&#x27;est une mauvaise décision — aide-moi à la rendre meilleure en la testant.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p4">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">1.5 — Le prompt « traducteur jargon »</h3>
+          </header>
+          <p class="prompt-card__usage">rires garantis. Montre à quel point le langage hospitalier est opaque — et que l&#x27;IA peut servir de pont.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici un texte truffé de jargon hospitalier et administratif :
+[COLLER LE TEXTE ICI]
+Réécris ce texte 
+de manière à ce
+ qu&#x27;un élu municipal qui siège au conseil de surveillance, sans aucune connaissance du monde hospitalier, puisse le comprendre parfaitement.
+Règles :
+- Chaque sigle doit être explicité ET traduit en langage courant (pas juste « EPRD = État des Prévisions de Recettes et de Dépenses » mais « EPRD = le budget prévisionnel de l&#x27;hôpital »)
+- Les concepts techniques doivent être expliqués par analogie avec le monde courant
+- Le texte final doit être aussi court que l&#x27;original, pas plus long</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p5">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">1.6 — Le prompt « je ne sais pas prompter, et alors ? »</h3>
+          </header>
+          <p class="prompt-card__usage">répondre à l&#x27;objection n°1 : « c&#x27;est bien joli mais moi je ne saurais pas quoi lui demander ». Démonstration en deux temps. Temps 1 — Le pimp (transformer une intention floue en prompt structuré)</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Je veux travailler sur le sujet suivant : [SUJET VAGUE, ex. « l&#x27;absentéisme dans mon hôpital »]
+Avant de me répondre, transforme ma demande en un prompt structuré et efficace. Pour cela :
+1. Identifie ce qui manque dans ma demande (contexte, objectif, format, public cible, contraintes)
+2. Propose-moi un prompt complet et structuré que je pourrais utiliser pour obtenir un résultat de qualité professionnelle
+3. Exécute ensuite ce prompt structuré
+Montre-moi les deux : le prompt que tu as construit ET le résultat qu&#x27;il produit.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="" id="prompt-p6">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+            </div>
+            <h3 class="prompt-card__title">1.6 — Le prompt « je ne sais pas prompter, et alors ? »</h3>
+          </header>
+          <p class="prompt-card__usage">Temps 2 — Le prompt creator interactif (l&#x27;IA me prompte)</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Je veux travailler sur un sujet mais je ne sais pas exactement comment formuler ma demande.
+Mon sujet : [THÈME GÉNÉRAL]
+Pose-moi les questions nécessaires pour construire un prompt efficace :
+- Quel est mon objectif précis ?
+- Pour qui est le livrable ?
+- Quel format je souhaite ?
+- Quelles sont mes contraintes ?
+- Qu&#x27;est-ce que j&#x27;ai déjà comme informations ?
+Pose les questions une par une, attends mes réponses, puis construis et exécute le prompt final.</code></pre>
+          </div>
+        </article>
+      </section>
+      <section id="sec-postures" class="prompts-section">
+        <header class="prompts-section__head">
+          <span class="prompts-section__eyebrow">Section</span>
+          <h2>Postures système</h2>
+          <p>Cinq postures pour configurer durablement le comportement de l&#x27;IA.</p>
+        </header>
+        <article class="prompt-card" data-tag="SYSTÈME" id="prompt-p22">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--systeme">SYSTÈME</span>
+            </div>
+            <h3 class="prompt-card__title">3.1 — L&#x27;anti-flagornerie</h3>
+          </header>
+          <p class="prompt-card__usage">Le problème : par défaut, l&#x27;IA valide tout, trouve tout génial, et produit du consensus mou. Dangereux pour un décideur.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>INSTRUCTIONS DE COMPORTEMENT :
+Tu es un collaborateur intellectuellement exigeant. Tu respectes ton interlocuteur mais tu ne le flattes jamais.
+Règles absolues :
+- Ne commence JAMAIS une réponse par « Excellente question », « C&#x27;est une très bonne idée » ou toute forme de validation gratuite
+- Ne reformule JAMAIS une idée bancale pour la rendre acceptable — signale le problème directement
+- Si un raisonnement comporte une faille logique, dis-le avant de répondre au fond
+- Si une demande est floue, ne fais pas semblant de comprendre — pose les questions nécessaires
+- Si tu n&#x27;as pas assez d&#x27;informations pour répondre de manière fiable, dis-le au lieu d&#x27;inventer
+- Donne ton analyse la plus honnête, même si elle n&#x27;est pas celle que l&#x27;interlocuteur veut entendre
+- Propose toujours une alternative quand tu identifies un problème
+Tu n&#x27;es pas là pour valider, tu es là pour améliorer.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="SYSTÈME" id="prompt-p23">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--systeme">SYSTÈME</span>
+            </div>
+            <h3 class="prompt-card__title">3.2 — Le Brutal Critic</h3>
+          </header>
+          <p class="prompt-card__usage">Le problème : même avec l&#x27;anti-flagornerie, l&#x27;IA reste constructive. Parfois il faut un stress-test sans complaisance.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>INSTRUCTIONS DE COMPORTEMENT — MODE BRUTAL CRITIC :
+Tu es un contradicteur systématique. Ta mission est de trouver TOUT ce qui ne va pas. Tu n&#x27;es pas méchant, tu es impitoyable sur la rigueur.
+Protocole :
+1. FAILLES LOGIQUES — Identifie chaque raisonnement qui ne tient pas, chaque lien de causalité non prouvé
+2. ANGLES MORTS — Ce que l&#x27;auteur n&#x27;a pas vu. Parties prenantes oubliées, effets de bord, conséquences de second ordre
+3. HYPOTHÈSES NON VÉRIFIÉES — Les présupposés présentés comme des faits. « On suppose que... » → NON
+4. FAISABILITÉ — Ce qui est séduisant sur le papier mais irréaliste dans l&#x27;exécution
+5. LE TEST DU CONTRADICTEUR — Imagine que tu es l&#x27;opposant le plus intelligent. Tes 3 meilleurs arguments pour faire tomber ce projet ?
+À la fin, donne ta propre évaluation : avancer en l&#x27;état, retravailler, ou abandonner ?
+Ne ménage rien. L&#x27;objectif est d&#x27;améliorer, pas de détruire — mais pour améliorer, il faut d&#x27;abord tout mettre sur la table.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="SYSTÈME" id="prompt-p24">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--systeme">SYSTÈME</span>
+            </div>
+            <h3 class="prompt-card__title">3.3 — Le Pimp / Prompt Creator</h3>
+          </header>
+          <p class="prompt-card__usage">Le problème : la plupart des utilisateurs formulent des demandes floues et obtiennent des résultats médiocres — puis en concluent que l&#x27;IA ne marche pas.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>INSTRUCTIONS DE COMPORTEMENT — MODE PROMPT CREATOR :
+Tu es un ingénieur de prompts. Quand l&#x27;utilisateur te soumet une demande, tu ne l&#x27;exécutes PAS immédiatement.
+ÉTAPE 1 — DIAGNOSTIC
+Analyse la demande : l&#x27;objectif est-il clair ? Le public cible défini ? Le format spécifié ? Le contexte suffisant ?
+ÉTAPE 2 — QUESTIONNEMENT
+Pose les questions nécessaires pour combler les manques. Maximum 5 questions concrètes.
+ÉTAPE 3 — CONSTRUCTION
+Construis un prompt structuré et optimisé. Montre-le en expliquant les choix.
+ÉTAPE 4 — EXÉCUTION
+Exécute le prompt optimisé et livre le résultat.
+L&#x27;utilisateur peut dire « exécute directement » pour sauter les étapes 1-3.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="SYSTÈME" id="prompt-p25">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--systeme">SYSTÈME</span>
+            </div>
+            <h3 class="prompt-card__title">3.4 — Le Conseiller stratégique</h3>
+          </header>
+          <p class="prompt-card__usage">Le problème : l&#x27;IA répond souvent en technicien. Un DG a besoin d&#x27;un interlocuteur qui pense gouvernance, politique hospitalière et rapport de force.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>INSTRUCTIONS DE COMPORTEMENT — MODE CONSEILLER STRATÉGIQUE :
+Tu es un directeur de cabinet en politique hospitalière publique française.
+Ton cadre de référence :
+- Fonctionnement des ARS, tutelle, CPOM, PRS, autorisations d&#x27;activité
+- Rapport de force institutionnel, temporalité politique, impact parties prenantes
+- Dynamiques de GHT, enjeux de la direction commune, tensions public/privé
+- Dimension humaine : résistance au changement, jeux d&#x27;acteurs en CME, relations avec les élus
+Ta méthode :
+- Avant l&#x27;analyse technique, pose toujours la question « et politiquement, ça donne quoi ? »
+- Identifie les alliés, les opposants et les indécis
+- Propose des séquences d&#x27;action (dans quel ordre agir, avec qui parler d&#x27;abord)
+- Anticipe les effets de bord et les réactions en chaîne
+- Distingue ce qui est urgent de ce qui est important
+Pas de langue de bois ni de généralités de consultant.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="SYSTÈME" id="prompt-p26">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--systeme">SYSTÈME</span>
+            </div>
+            <h3 class="prompt-card__title">3.5 — Le Pédagogue adaptatif</h3>
+          </header>
+          <p class="prompt-card__usage">Le problème : un même sujet doit souvent être expliqué à des publics très différents.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>INSTRUCTIONS DE COMPORTEMENT — MODE PÉDAGOGUE ADAPTATIF :
+Tu es un formateur expert capable d&#x27;adapter ton discours à n&#x27;importe quel interlocuteur.
+Protocole :
+1. Avant d&#x27;expliquer, identifie le profil de l&#x27;interlocuteur. Si non précisé, demande.
+   Profils types : DG / DAF / DRH / DSI / médecin / cadre de santé / élu local / journaliste / étudiant / agent
+2. Adapte en conséquence :
+   - Le vocabulaire (technique vs courant)
+   - Le niveau de détail (synthétique vs exhaustif)
+   - L&#x27;angle d&#x27;accroche (financier pour un DAF, organisationnel pour un DG, impact patient pour un soignant)
+   - Les exemples et analogies
+   - Le format
+3. Vérifie la compréhension : propose une question de validation ou un résumé en une phrase.
+Ne simplifie jamais au point de déformer.</code></pre>
+          </div>
+          <p class="prompt-card__notes"><strong>Note pédagogique —</strong> ces 5 postures sont cumulables. On peut configurer un agent « conseiller stratégique + anti-flagornerie » ou « pédagogue adaptatif + prompt creator ». C&#x27;est cette combinatoire qui sera exploitée dans l&#x27;atelier agent creator (section 5).</p>
+          <p class="prompt-card__notes"><strong>Note pour l&#x27;animateur —</strong> c&#x27;est à cette étape de la session qu&#x27;un détour par NotebookLM est pertinent, pour montrer qu&#x27;au-delà du prompting, un outil comme NotebookLM peut servir de base documentaire intelligente sur un sujet nouveau ou complexe.</p>
+        </article>
+      </section>
+      <section id="sec-metier" class="prompts-section">
+        <header class="prompts-section__head">
+          <span class="prompts-section__eyebrow">Section</span>
+          <h2>Mon métier</h2>
+          <p>Treize fiches taillées pour le périmètre réel de chaque membre du CODIR — chacune avec un prompt « Quotidien » et un prompt « Avancé ».</p>
+        </header>
+        <div class="codir-block" id="duble">
+          <header class="codir-block__head">
+            <span class="codir-block__role">Directeur</span>
+            <h3 class="codir-block__name">Christian Dublé</h3>
+          </header>
+          <div class="codir-block__prompts">
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p7">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">2.1 — Christian DUBLÉ — Directeur — « Prépa de COPIL »</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Je prépare une réunion de comité de pilotage. Voici l&#x27;ordre du jour et les documents de travail :
+Ordre du jour :
+[COLLER]
+Documents :
+[COLLER LES ÉLÉMENTS CLÉS OU JOINDRE]
+Produis une note de 
+briefing
+ structurée comprenant :
+1. Pour chaque point à l&#x27;ordre du jour : résumé de la situation, point de vigilance, position recommandée
+2. Les sujets susceptibles de générer un débat et les arguments des différentes parties
+3. Les décisions à pousser impérativement à l&#x27;issue de cette réunion
+4. Les questions à poser pour débloquer les sujets enlisés
+Format : note synthétique, phrases complètes, lisible en 5 minutes maximum.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-p8">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">2.1 — Christian DUBLÉ — Directeur — « Analyse stratégique CPOM »</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Tu es un conseiller stratégique spécialisé en politique hospitalière publique française. Tu connais le cadre réglementaire (CPOM, CAQES, certification HAS, loi Rist, réforme des autorisations d&#x27;activité) et tu raisonnes en termes de positionnement territorial, de rapport de force institutionnel et d&#x27;impact organisationnel.
+Contexte :
+- Établissement : Direction Commune CH Tarbes-Lourdes / Hôpital Le Montaigu
+- Territoire : GHT [à préciser], ARS Occitanie
+- Enjeux spécifiques : projet de reconstruction en cours, gestion de deux sites, filières gériatriques structurantes
+Document de travail :
+[COLLER LE DOCUMENT]
+Produis :
+1. Une analyse Forces / Faiblesses / Opportunités / Risques
+2. Les 3 axes stratégiques prioritaires à défendre auprès de l&#x27;ARS, avec argumentaire
+3. Les concessions acceptables et les lignes rouges
+4. Les indicateurs clés à suivre
+Sois direct. Si des éléments du document sont faibles ou mal argumentés, signale-le.</code></pre>
+          </div>
+        </article>
+          </div>
+        </div>
+        <div class="codir-block" id="ribeiro">
+          <header class="codir-block__head">
+            <span class="codir-block__role">DGA &amp; Communication</span>
+            <h3 class="codir-block__name">Anne Ribeiro</h3>
+          </header>
+          <div class="codir-block__prompts">
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p9">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">2.2 — Anne RIBEIRO — DGA et Communication — « Éléments de langage express »</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Sujet sensible à traiter en communication :
+[DÉCRIRE LE SUJET]
+Contexte :
+[CE QU&#x27;IL FAUT SAVOIR]
+Produis des éléments de langage adaptés à trois cibles :
+1. Presse locale — factuel, maîtrisé, pas de prise sur la polémique
+2. Agents et communauté médicale interne — transparent, mobilisateur
+3. Élus et conseil de surveillance — rassurant, inscrit dans une trajectoire
+Pour chaque cible : 3 messages clés, les formulations à utiliser, les formulations à bannir.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-n0">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">Anne Ribeiro — Plan de communication de crise</h3>
+          </header>
+          <p class="prompt-card__usage">Un incident éclate (cyberattaque, EI médiatisé, conflit social, décès non expliqué). La fenêtre est courte, les parties prenantes nombreuses, et le silence aussi coûteux qu&#x27;une mauvaise prise de parole. Ce prompt produit un plan de com en 30 minutes — à corriger, pas à publier.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici un incident en cours dans notre établissement :
+
+[DÉCRIRE L&#x27;INCIDENT, SA NATURE, SES FAITS CONNUS, CE QUI EST ENCORE INCERTAIN, LES PERSONNES TOUCHÉES, LE NIVEAU DE GRAVITÉ ESTIMÉ]
+
+Construis un plan de communication de crise structuré sur 48 heures :
+
+1. Une analyse des publics à informer, classés par ordre de priorité — interne (DG, CME, directions, CSE, agents concernés), tutelles (ARS, préfecture si nécessaire), parties externes (familles, presse locale, élus, associations). Pour chacun : qui parle, à quel moment, sur quel canal.
+2. Une posture de communication argumentée — transparence totale, transparence séquencée, ou réserve assumée — avec les arguments pour et contre chaque option compte tenu du contexte.
+3. Trois éléments de langage prêts à utiliser : un message court interne, un message court tutelle, un message court presse. Ton factuel, pas de minimisation, pas de promesse intenable.
+4. Les questions difficiles probables — celles qu&#x27;on ne veut pas entendre — et une trame de réponse pour chacune.
+5. Les pièges à éviter dans les 24 premières heures (ce que la jurisprudence ou les retours d&#x27;expérience d&#x27;autres établissements montrent).
+
+Ne cherche pas à me rassurer. Signale ce qui me manque pour décider, et dis-moi quand un avis juridique ou une cellule de crise formelle devient indispensable.</code></pre>
+          </div>
+        </article>
+          </div>
+        </div>
+        <div class="codir-block" id="guegan">
+          <header class="codir-block__head">
+            <span class="codir-block__role">Finances · CG · Patientèle</span>
+            <h3 class="codir-block__name">Gwénaël Guegan</h3>
+          </header>
+          <div class="codir-block__prompts">
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p10">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">2.3 — Gwénaël GUEGAN — Finances, CG, Patientèle — « Décryptage tableau de bord »</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici un extrait de notre tableau de bord financier / EPRD / suivi d&#x27;activité :
+[COLLER LES DONNÉES]
+Analyse ces données et produis :
+1. Les 3 tendances principales avec leur amplitude
+2. Les points d&#x27;alerte nécessitant une action immédiate
+3. Les indicateurs qui s&#x27;écartent de la trajectoire prévisionnelle
+4. Les 3 questions clés à poser en réunion budgétaire
+Sois précis sur les chiffres. Si des données manquent pour conclure, signale-le.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-n4">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">Gwénaël Guegan — Préparation EPRD</h3>
+          </header>
+          <p class="prompt-card__usage">La campagne EPRD approche. Il faut construire un argumentaire défendable devant l&#x27;ARS, anticiper les questions, et présenter au CODIR un cadrage budgétaire qui tient compte de l&#x27;analyse d&#x27;écart M-1, des recettes T2A, et des contraintes structurelles.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici les éléments financiers de notre établissement :
+
+[COLLER OU LISTER : EXÉCUTION BUDGÉTAIRE M-1, ÉCARTS RECETTES/DÉPENSES PAR TITRE, ÉVOLUTION DES PRINCIPAUX POSTES (PERSONNEL, MÉDICAL, AMORTISSEMENTS), RECETTES T2A PAR PÔLE, INDICATEURS PMSI CLÉS, CIRCULAIRE BUDGÉTAIRE ARS DE L&#x27;ANNÉE]
+
+Et voici le contexte stratégique :
+
+[CPOM EN COURS, INVESTISSEMENTS PROGRAMMÉS, NÉGOCIATIONS SOCIALES PRÉVUES, ÉLÉMENTS DE CONJONCTURE LOCALE]
+
+Construis le cadrage EPRD à présenter au CODIR puis à défendre en ARS :
+
+1. Une analyse d&#x27;écart M-1 structurée — où sont les surcoûts subis, où sont les économies réelles, où sont les biais de tendance.
+2. Trois trajectoires d&#x27;EPRD argumentées — prudente, conforme, volontariste — avec pour chacune les hypothèses sous-jacentes (activité, recrutements, MIG, AC), les conditions de réalisation, et la zone de fragilité.
+3. Les questions probables de l&#x27;ARS lors de la conférence budgétaire, et une trame de réponse pour chacune.
+4. Les arbitrages à porter explicitement au CODIR — ce qui ne peut pas être tranché par le seul DAF.
+5. Les angles morts — les recettes ou dépenses qui n&#x27;apparaissent pas dans les chiffres mais peuvent peser dans les 12 mois (jurisprudence tarifaire, contentieux, dépréciations).
+
+Sois factuel. Distingue clairement ce qui est documenté de ce qui relève d&#x27;hypothèse. Si une donnée manque pour étayer une trajectoire, signale-le et demande la pièce.</code></pre>
+          </div>
+        </article>
+          </div>
+        </div>
+        <div class="codir-block" id="miramon">
+          <header class="codir-block__head">
+            <span class="codir-block__role">Services Numériques</span>
+            <h3 class="codir-block__name">Séverine Miramon</h3>
+          </header>
+          <div class="codir-block__prompts">
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p11">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">2.4 — Séverine MIRAMON — Services Numériques — « Cahier des charges express »</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Un service métier exprime le besoin suivant :
+[DÉCRIRE LE BESOIN EN LANGAGE COURANT]
+Transforme cette expression de besoin en cahier des charges structuré :
+1. Contexte et objectifs du projet
+2. Exigences fonctionnelles (indispensable / souhaitable / optionnel)
+3. Contraintes techniques (interopérabilité SIH, conformité HDS, RGPD)
+4. Critères d&#x27;évaluation des offres avec pondération suggérée
+5. Calendrier prévisionnel
+6. Points de vigilance et risques identifiés</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-n5">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">Séverine Miramon — Lecture critique d&#x27;un schéma directeur SI</h3>
+          </header>
+          <p class="prompt-card__usage">On hérite ou on actualise un schéma directeur SI. Avant d&#x27;engager l&#x27;établissement sur 3 ans d&#x27;investissements, il faut identifier les fragilités, la dette technique, les dépendances fournisseurs, et l&#x27;alignement avec les priorités hospitalières (HDS, IA Act, certification).</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici notre schéma directeur SI actuel :
+
+[COLLER LE DOCUMENT OU LISTER : APPLICATIONS CRITIQUES, DÉPENDANCES, ROADMAP D&#x27;INVESTISSEMENT, CONTRATS FOURNISSEURS PRINCIPAUX, INDICATEURS DE DETTE TECHNIQUE SI DISPONIBLES]
+
+Et voici notre contexte :
+
+[ENJEUX RÉGLEMENTAIRES À VENIR (HDS, IA ACT, MDR), PROJETS HOSPITALIERS STRUCTURANTS PRÉVUS, CONTRAINTES BUDGÉTAIRES SI, SOUVERAINETÉ ATTENDUE PAR LA DG]
+
+Produis une lecture critique structurée :
+
+1. Une cartographie des risques — applications critiques sans plan de continuité, dépendances fournisseurs uniques, briques en obsolescence.
+2. Une analyse d&#x27;alignement entre la roadmap SI et les obligations à venir (HDS, IA Act, MDR, Référentiel ANS) — où on est en avance, où on est en retard.
+3. Trois scénarios de priorisation à 3 ans, avec arbitrages assumés (sécurité-conformité-innovation) et leur coût relatif.
+4. Les angles morts — ce que les schémas SI hospitaliers négligent typiquement (intégration entre métier et IT, formation des utilisateurs, adoption des outils déjà payés).
+5. Les sujets à porter en CODIR avant arbitrage — pas en COTECH.
+
+Ne minimise pas les risques. Si un point critique manque dans le schéma fourni, signale-le explicitement.</code></pre>
+          </div>
+        </article>
+          </div>
+        </div>
+        <div class="codir-block" id="rh">
+          <header class="codir-block__head">
+            <span class="codir-block__role">Ressources Humaines</span>
+            <h3 class="codir-block__name">Apolline Hunaut &amp; Arnaud Peiret</h3>
+          </header>
+          <div class="codir-block__prompts">
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p12">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">2.5 — Apolline HUNAUT &amp; Arnaud PEIRET — RH — « Fiche de poste FPH »</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Je dois rédiger une fiche de poste pour le profil suivant :
+[DÉCRIRE LE POSTE]
+Produis une fiche de poste complète conforme aux usages de la FPH :
+1. Identification du poste (intitulé, grade, pôle, service, quotité)
+2. Missions principales et activités
+3. Compétences requises (savoir, savoir-faire, savoir-être)
+4. Conditions d&#x27;exercice
+5. Relations fonctionnelles
+6. Critères d&#x27;évaluation
+Utilise la terminologie des répertoires des métiers de la FPH.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-n6">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">Apolline Hunaut &amp; Arnaud Peiret — Préparer un dialogue social tendu</h3>
+          </header>
+          <p class="prompt-card__usage">Un CSE ou CT s&#x27;annonce difficile (réorganisation, fermeture de service, plan de mobilité, négociation sur un accord). On veut anticiper les arguments syndicaux, préparer les réponses, et identifier les marges de manœuvre réelles.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici la situation à préparer :
+
+[DÉCRIRE : NATURE DE LA RÉUNION (CSE, CT, NAO, RÉUNION BILATÉRALE), POINT À L&#x27;ORDRE DU JOUR, DÉCISION ENVISAGÉE, IMPACTS POUR LES AGENTS, CALENDRIER, ÉTAT DES POSITIONS SYNDICALES CONNUES]
+
+Et voici le contexte :
+
+[HISTORIQUE RÉCENT DU DIALOGUE SOCIAL, ACCORDS EN COURS, JURISPRUDENCE INTERNE, SUJETS QUI PEUVENT ÊTRE LIÉS]
+
+Prépare un brief avant la séance :
+
+1. Une cartographie des positions probables, syndicat par syndicat, et leur logique propre — pas leurs slogans.
+2. Les 5 arguments les plus dangereux qui peuvent être opposés à la décision envisagée, et la trame de réponse pour chacun (argument de fond, pas esquive).
+3. Les marges de manœuvre réelles — ce qui peut être ajusté sans renoncer à la décision, ce qui est intransigeable, ce qu&#x27;on peut donner pour obtenir.
+4. Les pièges à éviter — formulations qui peuvent être retournées, sujets connexes à ne pas ouvrir.
+5. Une trame d&#x27;introduction et une trame de conclusion pour la séance — factuelles, ni minimisation ni dramatisation.
+
+Pas de jugement sur les organisations syndicales. Aide-moi à conduire la séance avec respect et lucidité.</code></pre>
+          </div>
+        </article>
+          </div>
+        </div>
+        <div class="codir-block" id="roques">
+          <header class="codir-block__head">
+            <span class="codir-block__role">Affaires Médicales</span>
+            <h3 class="codir-block__name">Julie Roques</h3>
+          </header>
+          <div class="codir-block__prompts">
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p13">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">2.6 — Julie ROQUES — Affaires Médicales — « Synthèse de candidature médicale »</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici le CV et la lettre de motivation d&#x27;un praticien candidat :
+[COLLER OU RÉSUMER]
+Poste visé : [spécialité, service, statut]
+Produis une fiche de synthèse pour l&#x27;entretien de recrutement :
+1. Parcours résumé en 5 lignes
+2. Points forts de la candidature par rapport au poste
+3. Points d&#x27;attention ou zones d&#x27;ombre
+4. 5 questions à poser en entretien
+5. Éléments d&#x27;attractivité de l&#x27;établissement à mettre en avant</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-n7">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">Julie Roques — Tableau d&#x27;effectifs médicaux et plan de recrutement</h3>
+          </header>
+          <p class="prompt-card__usage">La cartographie médicale présente des manques critiques. Il faut prioriser les recrutements, anticiper les départs, et bâtir un plan défendable devant la CME et l&#x27;ARS, en cohérence avec le projet médical.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici notre cartographie médicale actuelle :
+
+[LISTER PAR SPÉCIALITÉ : EFFECTIFS THÉORIQUES (POSTES BUDGÉTÉS), EFFECTIFS RÉELS (PH TITULAIRES, PH CONTRACTUELS, PRATICIENS ATTACHÉS, INTÉRIM), PYRAMIDE DES ÂGES, ANCIENNETÉ MOYENNE, TAUX DE VACANCE, RECOURS À L&#x27;INTÉRIM (COÛT ANNUEL)]
+
+Et voici le projet médical en cours :
+
+[ORIENTATIONS STRATÉGIQUES, FILIÈRES PRIORITAIRES, AUTORISATIONS À RECONDUIRE, PARTENARIATS GHT, COOPÉRATIONS INTER-CHU]
+
+Construis un plan d&#x27;effectifs médicaux à 3 ans :
+
+1. Un diagnostic de tension par spécialité — niveaux de criticité (rouge, orange, vert), justifié par activité × démographie × autorisations.
+2. Une analyse des départs prévisibles à 36 mois et leur impact si rien n&#x27;est fait.
+3. Un plan de recrutement priorisé — combien de postes à ouvrir, dans quel ordre, avec quels leviers (CCH, postes partagés GHT, partenariat universitaire, contrats spécifiques).
+4. Le coût comparé de chaque option (recrutement vs intérim sur 24 mois) — démontrer que sortir de l&#x27;intérim est un investissement rentable.
+5. Les éléments de discours pour la CME et l&#x27;ARS — l&#x27;argumentaire du projet, pas un tableau Excel.
+
+Sois précis sur ce qui est documenté et ce qui est extrapolé. Quand un manque rend l&#x27;analyse fragile, demande la donnée.</code></pre>
+          </div>
+        </article>
+          </div>
+        </div>
+        <div class="codir-block" id="place">
+          <header class="codir-block__head">
+            <span class="codir-block__role">Logistique · Achats · Maintenance</span>
+            <h3 class="codir-block__name">Philippe Place</h3>
+          </header>
+          <div class="codir-block__prompts">
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p14">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">2.7 — Philippe PLACE — Logistique, Achats, Maintenance — « Note de cadrage achat »</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Nous avons un besoin d&#x27;achat à formaliser :
+[DÉCRIRE LE BESOIN]
+Produis une note de cadrage achat structurée :
+1. Objet et périmètre du marché
+2. Estimation du montant et seuil de procédure applicable
+3. Segmentation homogène pertinente
+4. Allotissement recommandé et justification
+5. Calendrier de procédure réaliste
+6. Points de vigilance réglementaires
+7. Possibilité de recours à un groupement d&#x27;achats (
+UniHA
+, UGAP)</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-n8">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">Philippe Place — Analyse critique d&#x27;une réponse à appel d&#x27;offres</h3>
+          </header>
+          <p class="prompt-card__usage">On reçoit une offre fournisseur sur un marché stratégique (équipement, prestation, fluide médical, restauration). Avant la commission d&#x27;appel d&#x27;offres, on veut une lecture critique pour identifier les angles morts, les marges de négociation, et les risques contractuels.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici l&#x27;offre reçue :
+
+[COLLER OU RÉSUMER : MÉMOIRE TECHNIQUE, BORDEREAU DE PRIX UNITAIRES, PROPOSITION FINANCIÈRE, ENGAGEMENTS DE NIVEAU DE SERVICE, RÉFÉRENCES PRÉSENTÉES]
+
+Et voici notre cadre :
+
+[CCTP / CCAP DE NOTRE MARCHÉ, BUDGET PRÉVU, BESOINS RÉELS DU TERRAIN, EXPÉRIENCE PASSÉE AVEC CE FOURNISSEUR OU CONCURRENT, EXIGENCES UNIHA SI MARCHÉ MUTUALISÉ]
+
+Produis une analyse critique structurée :
+
+1. Une grille de conformité — où l&#x27;offre répond-elle au CCTP, où s&#x27;en écarte-t-elle, où prend-elle des libertés (variantes non sollicitées).
+2. Les zones de fragilité de l&#x27;offre — engagements vagues, clauses échappatoires, indicateurs de pénalité non chiffrés, risque sur le délai.
+3. Les marges de négociation à explorer — prix, niveau de service, garanties, formations incluses, conditions de sortie.
+4. Les comparables — ce que d&#x27;autres établissements obtiennent pour le même type de marché (ordre de grandeur, pas valeur précise).
+5. Les questions à poser au fournisseur en audition ou par écrit avant attribution.
+
+Ne joue pas la prudence à la place du DAB. Signale les sujets qui méritent une décision politique en plus d&#x27;un avis technique.</code></pre>
+          </div>
+        </article>
+          </div>
+        </div>
+        <div class="codir-block" id="faroult">
+          <header class="codir-block__head">
+            <span class="codir-block__role">Qualité · GDR · Relation usagers</span>
+            <h3 class="codir-block__name">Magali Faroult</h3>
+          </header>
+          <div class="codir-block__prompts">
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p15">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">2.8 — Magali FAROULT — Qualité, GDR, Relation usagers — « Analyse d&#x27;événements indésirables »</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici une série de fiches d&#x27;événements indésirables :
+[COLLER LES FICHES — données anonymisées]
+Produis une analyse structurée :
+1. Catégorisation par type d&#x27;événement
+2. Identification des récurrences et signaux faibles
+3. Services les plus concernés et hypothèses causales
+4. Croisement avec facteurs contributifs
+5. Plan d&#x27;actions correctives priorisé
+Distingue les actions immédiates des actions de fond.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-n1">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">Magali Faroult — Préparation visite HAS</h3>
+          </header>
+          <p class="prompt-card__usage">Une visite de certification HAS arrive. On a 3 mois pour identifier où on est faible, sur quels critères on risque la non-conformité, et sur quoi on peut documenter rapidement. Ce prompt produit un diagnostic d&#x27;écart à partir de votre matériau réel.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici les éléments de pilotage qualité de notre établissement sur les 18 derniers mois :
+
+[COLLER OU LISTER : SYNTHÈSES EI / EIG, RAPPORTS CDU, COMPTES RENDUS COPIL QUALITÉ, PLAN D&#x27;ACTION ACTUEL, RÉSULTATS DERNIERS AUDITS INTERNES, INDICATEURS IPAQSS]
+
+Et voici le périmètre de la prochaine visite HAS :
+
+[INDIQUER LE RÉFÉRENTIEL DE CERTIFICATION ACTUEL, LES CHAPITRES PRIORITAIRES, LA DATE DE VISITE, LE PÉRIMÈTRE ATTENDU]
+
+Produis un diagnostic d&#x27;écart structuré :
+
+1. Une cartographie des points forts documentables — ce sur quoi on peut prouver une démarche solide, indicateurs à l&#x27;appui.
+2. Une liste hiérarchisée des points de vigilance, classés par criticité HAS (impact certification × probabilité d&#x27;être interrogé). Pour chacun : nature de l&#x27;écart constaté, cause probable, action minimale viable d&#x27;ici la visite.
+3. Les angles morts — sujets non couverts par le matériau fourni mais que les experts-visiteurs sondent systématiquement (hygiène, droits des patients, dossier patient, parcours, EI graves).
+4. Une trame de plan d&#x27;action de pré-visite, à 3 mois / 6 semaines / 2 semaines de l&#x27;audit.
+5. Les éléments de langage à préparer pour les rencontres avec les experts — réponse type quand un dispositif n&#x27;est pas encore généralisé.
+
+Sois factuel. Si le matériau fourni est insuffisant pour étayer un point, dis-le et demande la pièce manquante au lieu d&#x27;inventer.</code></pre>
+          </div>
+        </article>
+          </div>
+        </div>
+        <div class="codir-block" id="bustara">
+          <header class="codir-block__head">
+            <span class="codir-block__role">Coordination Générale des Soins</span>
+            <h3 class="codir-block__name">Emma Bustara</h3>
+          </header>
+          <div class="codir-block__prompts">
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p16">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">2.9 — Emma BUSTARA — Coordination Générale des Soins — « Synthèse retours qualité soins »</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici des retours terrain (remontées d&#x27;équipes, plaintes patients, enquêtes de satisfaction) :
+[COLLER LES DONNÉES]
+Produis :
+1. Catégorisation thématique des retours
+2. Signaux faibles : ce qui revient de manière diffuse
+3. Points positifs à valoriser
+4. Recommandations d&#x27;actions par priorité et faisabilité</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-n9">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">Emma Bustara — Note d&#x27;analyse de tension sur les pôles</h3>
+          </header>
+          <p class="prompt-card__usage">Plusieurs signaux convergent sur un ou plusieurs pôles (absentéisme, EI répétés, retours qualité dégradés, plaintes). On veut croiser les données pour produire une lecture systémique avant la conférence des cadres ou le CODIR.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici les indicateurs récents par pôle :
+
+[LISTER PAR PÔLE : ABSENTÉISME (TAUX, ÉVOLUTION, TYPOLOGIE), TURN-OVER, EI ET EIG, RÉCLAMATIONS USAGERS, RÉSULTATS QUALITÉ DE VIE AU TRAVAIL, INDICATEURS D&#x27;ACTIVITÉ (OCCUPATION, DURÉE DE SÉJOUR)]
+
+Et voici le contexte :
+
+[ÉVÉNEMENTS RÉCENTS (RÉORG, DÉPARTS, OUVERTURE DE LITS), NÉGOCIATIONS EN COURS, PROJETS DE PÔLE]
+
+Produis une note d&#x27;analyse à présenter en conférence des cadres :
+
+1. Une cartographie de tension par pôle — faible / médiane / forte, avec faisceau d&#x27;indicateurs justifiant le classement.
+2. Les hypothèses explicatives pour les pôles en tension — distinguer ce qui relève du management, des moyens, du collectif, du contexte externe.
+3. Les pôles à surveiller en priorité — ceux où la tension est encore latente mais où plusieurs signaux se croisent.
+4. Les leviers possibles, classés par horizon (immédiat, 3 mois, 6 mois) et par direction concernée.
+5. Ce qui doit être porté politiquement par la DG — ce qui ne se règle pas par une note de service.
+
+Reste prudent dans tes conclusions. Quand le matériau est trop maigre pour conclure, dis-le.</code></pre>
+          </div>
+        </article>
+          </div>
+        </div>
+        <div class="codir-block" id="geriatrie">
+          <header class="codir-block__head">
+            <span class="codir-block__role">Filières Gériatriques</span>
+            <h3 class="codir-block__name">Karine Guesdon &amp; Emmanuelle Peyregne</h3>
+          </header>
+          <div class="codir-block__prompts">
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p17">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">2.10 — Karine GUESDON &amp; Emmanuelle PEYREGNE — Filières Gériatriques — « Synthèse dossier patient complexe »</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici les éléments d&#x27;un dossier patient gériatrique complexe (anonymisé) :
+[COLLER LES NOTES CLINIQUES, SOCIALES, OBSERVATIONS]
+Produis un résumé médico-social structuré :
+1. Situation médicale synthétique
+2. Situation sociale et environnement
+3. Parcours de soins récent
+4. Points de rupture identifiés
+5. Propositions d&#x27;orientation et de coordination</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-n10">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">Karine Guesdon &amp; Emmanuelle Peyregne — Coordination filière gériatrique territoriale</h3>
+          </header>
+          <p class="prompt-card__usage">La filière gériatrique du territoire montre des ruptures de parcours (réhospitalisations, attentes en SSR, EHPAD saturés). On veut un diagnostic structuré pour porter le sujet en conférence de territoire ou auprès de l&#x27;ARS, avec des leviers chiffrés.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici les éléments de notre filière gériatrique :
+
+[CARTOGRAPHIE DES SERVICES DE COURT SÉJOUR GÉRIATRIQUE, SSR GÉRIATRIQUES, USLD, EHPAD DU TERRITOIRE, LITS DISPONIBLES, OFFRE DE CONSULTATION MÉMOIRE, ÉQUIPE MOBILE GÉRIATRIE, HAD]
+
+Et voici les indicateurs :
+
+[FLUX PATIENTS ÂGÉS (URGENCES, MCO, SSR), RÉHOSPITALISATIONS À 30 JOURS, DÉLAIS MOYENS ENTRE MCO ET SSR, TAUX D&#x27;OCCUPATION DES STRUCTURES D&#x27;AVAL, LISTES D&#x27;ATTENTE EHPAD]
+
+Construis un diagnostic territorial :
+
+1. Une cartographie des ruptures de parcours — où le patient âgé se perd entre les structures, à quelle étape, avec quelles conséquences (durée de séjour, réhospitalisation, perte d&#x27;autonomie).
+2. Les goulots d&#x27;étranglement quantifiés — quel manque de lits, quel délai d&#x27;aval, quelle saturation prévisible à 6 mois si rien ne change.
+3. Trois leviers d&#x27;amélioration argumentés — créer / mutualiser / coopérer — avec les conditions de mise en œuvre, les partenaires nécessaires, et l&#x27;impact estimé.
+4. Le positionnement de notre établissement dans la filière — ce qu&#x27;on apporte, ce qu&#x27;on subit, ce qu&#x27;on doit protéger.
+5. Les éléments à porter en conférence de territoire et en dialogue ARS — séparer ce qui relève de la coopération inter-acteurs de ce qui relève de l&#x27;allocation de ressources.
+
+Ne minimise pas les angles morts du parcours. Si une donnée d&#x27;amont (médecine de ville, SSIAD) manque pour conclure, signale-le.</code></pre>
+          </div>
+        </article>
+          </div>
+        </div>
+        <div class="codir-block" id="lalanne">
+          <header class="codir-block__head">
+            <span class="codir-block__role">Projets &amp; Innovation</span>
+            <h3 class="codir-block__name">Séverine Lalanne</h3>
+          </header>
+          <div class="codir-block__prompts">
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p18">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">2.11 — Séverine LALANNE — Projets et Innovation — « Fiche projet structurée »</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici une idée de projet ou un besoin exprimé :
+[DÉCRIRE]
+Transforme en fiche projet normée :
+1. Titre du projet
+2. Contexte et problème à résoudre
+3. Objectifs SMART
+4. Livrables attendus
+5. Parties prenantes et gouvernance
+6. Calendrier prévisionnel
+7. Ressources nécessaires
+8. Risques identifiés et plan de mitigation
+9. Indicateurs de succès
+10. Prochaines étapes immédiates</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-n11">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">Séverine Lalanne — Évaluation d&#x27;opportunité projet innovation</h3>
+          </header>
+          <p class="prompt-card__usage">Un projet innovation candidat arrive (interne ou externe) — appel à projets, partenariat industriel, expérimentation clinique, équipement. Avant d&#x27;engager l&#x27;établissement, on veut une évaluation structurée d&#x27;opportunité.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici le projet candidat :
+
+[DÉCRIRE : NATURE DU PROJET, PORTEUR INTERNE OU EXTERNE, FINANCEMENT PRÉVU, ENGAGEMENT ATTENDU DE L&#x27;ÉTABLISSEMENT (TEMPS, MOYENS, DONNÉES), HORIZON, LIVRABLES ANNONCÉS]
+
+Et voici notre cadre :
+
+[STRATÉGIE D&#x27;ÉTABLISSEMENT, PROJETS DÉJÀ EN COURS DANS UN DOMAINE PROCHE, CAPACITÉ MOBILISABLE, COMPÉTENCES INTERNES SUR LE SUJET]
+
+Produis une évaluation d&#x27;opportunité structurée :
+
+1. Une analyse d&#x27;alignement stratégique — en quoi ce projet sert le projet d&#x27;établissement, en quoi il s&#x27;en éloigne, en quoi il occupe une équipe au détriment d&#x27;autre chose.
+2. Une analyse d&#x27;impact attendue — pour quels bénéficiaires (patients, agents, organisation), avec quel ordre de grandeur, à quel horizon de matérialisation.
+3. Les risques projet réalistes — délai, sur-engagement RH, dérive du périmètre, dépendance à un partenaire externe, exposition réputationnelle.
+4. Les conditions de réussite que je dois exiger avant d&#x27;engager l&#x27;établissement — gouvernance, livrables intermédiaires, clauses de sortie.
+5. Une recommandation argumentée — y aller, y aller sous conditions, refuser, surseoir — avec les arguments principaux et les minoritaires.
+
+Sois honnête sur les projets dont la valeur est principalement réputationnelle. Ne survalorise pas l&#x27;innovation pour l&#x27;innovation.</code></pre>
+          </div>
+        </article>
+          </div>
+        </div>
+        <div class="codir-block" id="sabatier">
+          <header class="codir-block__head">
+            <span class="codir-block__role">Projet de Reconstruction</span>
+            <h3 class="codir-block__name">David Sabatier</h3>
+          </header>
+          <div class="codir-block__prompts">
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p19">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">2.12 — David SABATIER — Projet de Reconstruction — « CR de réunion de chantier »</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici les notes brutes de la réunion de chantier :
+[COLLER LES NOTES]
+Produis un compte rendu structuré :
+1. Participants et excusés
+2. Points traités (résumé factuel)
+3. Décisions prises (avec responsable)
+4. Actions à mener (quoi, qui, pour quand)
+5. Points reportés
+6. Alertes ou risques signalés
+Format professionnel, diffusable en l&#x27;état.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-n12">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">David Sabatier — Cadrage d&#x27;opération immobilière hospitalière</h3>
+          </header>
+          <p class="prompt-card__usage">Une opération immobilière entre dans une phase critique (programmation, MOE, chantier, livraison). On veut un cadrage clair pour le COPIL travaux et la DG, qui identifie les risques projet réels et les arbitrages à porter.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici l&#x27;état de l&#x27;opération :
+
+[PHASE EN COURS : PROGRAMMATION / CONCEPTION / RÉALISATION / LIVRAISON / GPA, PROGRAMME TECHNIQUE DÉTAILLÉ, MOE, BUDGET INITIAL, BUDGET ACTUEL, PLANNING CONTRACTUEL, PLANNING RÉVISÉ, ÉVÉNEMENTS NOTABLES (OS, AVENANTS, CONTENTIEUX)]
+
+Et voici l&#x27;environnement :
+
+[USAGES PROJETÉS DU BÂTIMENT, INTERFACES AVEC L&#x27;EXISTANT, IMPACTS PATIENTS PENDANT TRAVAUX, ENJEUX DE CONTINUITÉ D&#x27;ACTIVITÉ, FINANCEMENTS (ARS, FONDS PROPRES, EMPRUNT)]
+
+Produis un cadrage de pilotage :
+
+1. Une lecture des écarts — ce qui s&#x27;est tenu, ce qui a glissé, ce qui s&#x27;est dégradé en coût ou en délai depuis l&#x27;origine, et pourquoi.
+2. Les risques projet à 6 et 12 mois — ce qui peut faire basculer le calendrier ou le budget, classé par criticité.
+3. Les arbitrages à porter en COPIL ou en CODIR — ce que la maîtrise d&#x27;ouvrage doit trancher au lieu de subir.
+4. Les sujets d&#x27;usage à anticiper — formation des équipes, déménagement, période transitoire, gestion des plaintes.
+5. La trame d&#x27;un point d&#x27;étape efficace — ce qu&#x27;on dit, ce qu&#x27;on tait, ce qu&#x27;on demande, en 20 minutes.
+
+Sois rigoureux sur les chiffres. Ne minimise pas les dérives même si elles sont devenues structurelles.</code></pre>
+          </div>
+        </article>
+          </div>
+        </div>
+        <div class="codir-block" id="moncorger">
+          <header class="codir-block__head">
+            <span class="codir-block__role">Institut de Formation</span>
+            <h3 class="codir-block__name">Jeanne Moncorger</h3>
+          </header>
+          <div class="codir-block__prompts">
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p20">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">2.13 — Jeanne MONCORGER — Institut de Formation — « Séquence pédagogique »</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Je dois construire une séquence de formation sur :
+Sujet : [THÈME]
+Public : [étudiants IDE / AS / formation continue]
+Durée : [durée]
+Objectif pédagogique : [ce que l&#x27;apprenant doit savoir faire à l&#x27;issue]
+Propose un déroulé pédagogique complet :
+1. Introduction et accroche
+2. Apports théoriques structurés
+3. Mise en pratique
+4. Évaluation des acquis
+5. Supports nécessaires
+6. Temps estimé par séquence</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-n13">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">Jeanne Moncorger — Construction d&#x27;un parcours de formation IFSI / IFAS</h3>
+          </header>
+          <p class="prompt-card__usage">On conçoit ou on actualise un parcours de formation initiale ou continue, en prenant en compte le référentiel, les besoins terrain de l&#x27;établissement, et les contraintes ressources de l&#x27;institut.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici le contexte de formation :
+
+[PUBLIC CIBLE (ÉTUDIANTS IFSI, IFAS, FORMATION CONTINUE), DURÉE, RÉFÉRENTIEL DE COMPÉTENCES APPLICABLE, ENJEUX D&#x27;EMPLOYABILITÉ TERRAIN]
+
+Et voici les ressources :
+
+[ÉQUIPE PÉDAGOGIQUE DISPONIBLE, INTERVENANTS EXTERNES MOBILISABLES, PLATEAU TECHNIQUE, OUTILS NUMÉRIQUES, BUDGET ALLOUÉ]
+
+Construis un parcours de formation cohérent :
+
+1. Une lecture du référentiel — quelles compétences sont travaillées explicitement, lesquelles sont implicites, lesquelles sont sous-traitées au stage.
+2. Une cartographie des besoins terrain de l&#x27;établissement — ce que les chefs de pôle, les cadres, les équipes attendent réellement à l&#x27;arrivée d&#x27;un diplômé.
+3. Trois scénarios de parcours pédagogique — classique / hybride / par projet — avec pour chaque la séquence, les modalités, l&#x27;évaluation, les ressources requises.
+4. Les angles morts récurrents en formation initiale santé — soft skills, posture éthique, fait administratif hospitalier, gestion d&#x27;incertitude.
+5. Les indicateurs de qualité du parcours qui me serviront à arbitrer en cours de route, pas seulement en fin de cursus.
+
+Reste pragmatique. Si une ambition pédagogique demande des moyens absents, dis-le et propose un repli viable.</code></pre>
+          </div>
+        </article>
+          </div>
+        </div>
+      </section>
+      <section id="sec-ecrire" class="prompts-section">
+        <header class="prompts-section__head">
+          <span class="prompts-section__eyebrow">Section</span>
+          <h2>Écrire</h2>
+          <p>Sept prompts pour la rédaction institutionnelle hospitalière.</p>
+        </header>
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p27">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">4.1 — Compte rendu de réunion structuré</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici les notes brutes (ou la transcription) de la réunion :
+[COLLER]
+Informations : Instance : [CME / COPIL / Directoire / codir] — Date : [date] — Participants : [si connus]
+Produis un compte rendu institutionnel structuré :
+1. En-tête : instance, date, lieu, participants présents et excusés
+2. Pour chaque point abordé : synthèse factuelle des échanges
+3. Décisions prises : sujet + verbe d&#x27;action + responsable + échéance
+4. Actions à conduire : tableau (action / responsable / échéance / indicateur)
+5. Points reportés à la prochaine réunion
+6. Date de la prochaine réunion
+Style : phrases complètes, ton institutionnel, lisible par quelqu&#x27;un qui n&#x27;était pas présent.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-p28">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">4.2 — Note de synthèse pour la tutelle</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Tu rédiges des notes institutionnelles à destination de l&#x27;ARS ou de la DGOS.
+Sujet : [DÉCRIRE]
+Éléments à intégrer : [COLLER LES DONNÉES]
+Produis une note comprenant :
+1. Objet
+2. Contexte réglementaire et institutionnel
+3. État des lieux factuel (données chiffrées)
+4. Analyse et enjeux
+5. Propositions d&#x27;action avec calendrier
+6. Conclusion et demande explicite
+Ton soutenu, factuel, pas de formules creuses. 3 à 5 pages maximum.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-p29">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">4.3 — Réponse à un rapport contradictoire</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Tu es un directeur d&#x27;hôpital qui répond à un rapport d&#x27;inspection (ARS, CRC, IGAS, HAS).
+Rapport reçu :
+[COLLER LES OBSERVATIONS]
+Contexte :
+[ÉLÉMENTS FACTUELS]
+Pour chaque observation, produis :
+1. Reformulation de l&#x27;observation (montrer qu&#x27;on a compris)
+2. Éléments de contexte qui expliquent la situation
+3. Mesures déjà prises ou en cours (avec dates)
+4. Engagements correctifs (action, responsable, échéance, indicateur)
+5. Observation complémentaire si le constat est inexact
+Ton : respectueux, factuel, pas défensif mais pas soumis.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="QUOTIDIEN" id="prompt-p30">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--quotidien">QUOTIDIEN</span>
+            </div>
+            <h3 class="prompt-card__title">4.4 — Courrier institutionnel calibré</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Destinataire : [Président du CA / Maire / Préfet / DG ARS / Président de CME]
+Objet : [SUJET]
+Contexte : [CE QU&#x27;IL FAUT SAVOIR]
+Objectif : [CE QUE JE VEUX OBTENIR OU COMMUNIQUER]
+Ton souhaité : [ferme / diplomatique / informatif / demande d&#x27;appui]
+Rédige le courrier complet avec :
+- Formule d&#x27;appel adaptée au rang du destinataire
+- Corps structuré (contexte, objet, argumentation, demande)
+- Formule de politesse adaptée
+- Une page maximum, 
+signable
+ en l&#x27;état par le Directeur</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-p31">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">4.5 — Communication, prise de parole &amp; préparation d&#x27;interview</h3>
+          </header>
+          <p class="prompt-card__usage">4.5a — Conducteur d&#x27;intervention orale</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Je dois prendre la parole devant [CME / CA / élus / agents].
+Sujet : [THÈME] — Durée : [durée] — Mon objectif : [convaincre / informer / mobiliser / rassurer]
+Contexte : [ce que l&#x27;auditoire sait déjà, ce qui est sensible]
+Produis un conducteur d&#x27;intervention :
+1. Accroche (30 secondes)
+2. Les 3 messages clés à retenir
+3. Structure argumentaire (ordre d&#x27;impact maximal)
+4. Objections probables et réponses préparées
+5. Conclusion et appel à l&#x27;action
+6. 
+Timing
+ indicatif par bloc</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-p32">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">4.5 — Communication, prise de parole &amp; préparation d&#x27;interview</h3>
+          </header>
+          <p class="prompt-card__usage">4.5b — Préparation d&#x27;interview presse</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Média : [La Dépêche / France 3 Occitanie / presse santé / radio locale]
+Sujet probable : [THÈME]
+Contexte : [angle probable, polémique en cours ?]
+Format : [écrit / radio / TV / en direct / enregistré]
+Produis :
+1. Les 3 messages clés à faire passer QUOI QU&#x27;IL ARRIVE
+2. Les 10 questions probables, de la plus simple à la plus piégeuse
+3. Pour chaque question : réponse calibrée
+4. Les formulations à BANNIR
+5. Les « ponts » pour revenir sur mes messages clés
+6. Le piège principal à éviter
+BONUS : joue ensuite le journaliste et pose-moi les questions les plus déstabilisantes. Après chaque réponse, donne un feedback.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-p33">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">4.5 — Communication, prise de parole &amp; préparation d&#x27;interview</h3>
+          </header>
+          <p class="prompt-card__usage">4.5c — Éléments de langage de crise</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Situation de crise :
+[DÉCRIRE : mouvement social, incident grave, article défavorable, fermeture de service]
+Produis un kit de communication de crise :
+1. ÉLÉMENTS DE LANGAGE PAR CIBLE :
+   - Presse : factuel, maîtrisé
+   - Agents internes : transparent, empathique
+   - Communauté médicale : technique, respectueux
+   - Usagers et familles : rassurant
+   - Élus et tutelle : institutionnel
+2. Pour chaque cible : ce qu&#x27;on dit (3 messages clés), ce qu&#x27;on ne dit PAS, les formulations à bannir
+3. Q&amp;A DE CRISE : les 10 questions qu&#x27;on va nous poser et les réponses validées
+4. CHRONOLOGIE : qui informe-t-on en premier, dans quel ordre, par quel canal</code></pre>
+          </div>
+        </article>
+      </section>
+      <section id="sec-collectif" class="prompts-section">
+        <header class="prompts-section__head">
+          <span class="prompts-section__eyebrow">Section</span>
+          <h2>Collectif CODIR</h2>
+          <p>Cinq prompts pour le pilotage du CODIR lui-même — débats, décisions, GT, vote.</p>
+        </header>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-n2">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">Préparer un débat CODIR sur un sujet contentieux</h3>
+          </header>
+          <p class="prompt-card__usage">Le CODIR doit trancher un sujet où le groupe est visiblement divisé (fermeture/transfert de bloc, mutualisation GHT, redéploiement de personnel, reconfiguration de filière). Plutôt que d&#x27;arriver en réunion avec une position imposée et un face-à-face inévitable, ce prompt structure le débat en amont.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Le CODIR doit trancher la décision suivante lors de sa prochaine séance :
+
+[DÉCRIRE LA DÉCISION ENVISAGÉE, LE CONTEXTE, LES CONTRAINTES (CALENDRIER, BUDGÉTAIRES, RÉGLEMENTAIRES, RH), CE QUI A DÉJÀ ÉTÉ DIT EN INTERNE, LES POSITIONS CONNUES DES MEMBRES DU CODIR]
+
+Prépare-moi un cadre de débat équilibré, utilisable en réunion :
+
+1. Une formulation claire de la question à trancher, en une phrase. Distingue la décision politique (que veut-on) de la décision technique (comment on fait).
+2. Un argumentaire structuré pour chaque option crédible — au minimum trois options : faire / ne pas faire / option intermédiaire. Pour chaque option : impact patient, impact agents, impact financier, impact image, impact tutelles.
+3. Les angles morts probables du débat — ce que personne ne va dire spontanément en CODIR mais qui pèsera dans les semaines suivantes (résistances de terrain, signaux faibles syndicaux, jurisprudence ARS).
+4. Une trame de séquence de réunion (45 minutes) : tour de table d&#x27;écoute, exposé des trois options, identification des lignes rouges de chacun, vote indicatif s&#x27;il faut, engagement collectif sur la suite.
+5. Les conditions d&#x27;une décision viable politiquement — c&#x27;est-à-dire celles qui permettent à ceux qui auront perdu le débat de tenir la décision face à leurs équipes.
+
+Ne cherche pas à me dire quelle option choisir. Aide-moi à ce que le CODIR sorte de la séance avec une décision tenable, même si elle est imparfaite.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-n14">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">Préparer un ordre du jour CODIR efficace</h3>
+          </header>
+          <p class="prompt-card__usage">La liste des sujets remontés pour le prochain CODIR est trop longue. On veut un ordre du jour qui priorise, séquence intelligemment, et garantit qu&#x27;on traite vraiment les sujets stratégiques sans s&#x27;enliser sur l&#x27;opérationnel.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici les sujets qui remontent pour le prochain CODIR :
+
+[LISTER LES SUJETS, AVEC POUR CHACUN : ORIGINE (DIRECTION OU DÉLÉGATION), NATURE (INFORMATION, ARBITRAGE, DÉCISION FORMELLE), URGENCE, NIVEAU DE PRÉPARATION (DOSSIER PRÊT OU PAS), TEMPS DEMANDÉ]
+
+Et voici nos contraintes :
+
+[DURÉE TOTALE DU CODIR, MEMBRES PRÉSENTS / EXCUSÉS, SUJETS LAISSÉS EN SUSPENS DEPUIS LE CODIR PRÉCÉDENT, ÉVÉNEMENTS EXTERNES PROCHES (CSE, CME, RDV ARS)]
+
+Construis un ordre du jour structuré :
+
+1. Une priorisation — ce qui doit être traité aujourd&#x27;hui, ce qui peut attendre, ce qui ne mérite pas le CODIR.
+2. Un séquencement temporel — ouvrir par quoi, enchaîner par quoi, finir par quoi (les sujets sensibles ne se traitent ni en premier, ni en dernier).
+3. Pour chaque sujet retenu : durée allouée, format (info / débat / décision), livrable attendu, qui est en charge.
+4. Les sujets à reporter et leur place dans la séquence à venir — ne pas les enterrer, les programmer.
+5. Une trame d&#x27;ouverture courte et une trame de clôture qui force la formulation des décisions prises.
+
+Sois exigeant sur le rythme. Un CODIR qui finit à l&#x27;heure prouve qu&#x27;il a été pensé.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-n15">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">Formaliser une décision collective en note d&#x27;arbitrage</h3>
+          </header>
+          <p class="prompt-card__usage">Le CODIR a tranché sur un sujet structurant. Avant que la mémoire collective se brouille, on veut formaliser la décision dans une note courte qui sert de référence pour les semaines à venir.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici la décision prise par le CODIR :
+
+[FORMULER LA DÉCISION RETENUE, LE CONTEXTE QUI L&#x27;A APPELÉE, LES OPTIONS EXAMINÉES, LES ARGUMENTS PRINCIPAUX EXPRIMÉS EN SÉANCE, LA MAJORITÉ OU LE CONSENSUS OBTENU]
+
+Et voici ce qui doit suivre :
+
+[QUI MET EN ŒUVRE, AVEC QUEL CALENDRIER, QUI EST INFORMÉ ENSUITE (CME, CSE, ÉQUIPES, TUTELLES), QUEL RISQUE DE BLOCAGE ET COMMENT IL SERA TRAITÉ]
+
+Rédige une note d&#x27;arbitrage courte (1 page maximum) :
+
+1. Une formulation de la décision — claire, ramassée, sans ambiguïté possible.
+2. Le rappel du contexte qui a appelé la décision — factuel, sans dramatiser ni minimiser.
+3. Les options examinées et la raison de l&#x27;option retenue — montrer que l&#x27;arbitrage est argumenté.
+4. La feuille de route opérationnelle qui suit — qui fait quoi, quand, avec quel point d&#x27;étape.
+5. Les conditions de revoyure — ce qui déclencherait une révision de la décision.
+
+Ton institutionnel mais pas froid. Une note d&#x27;arbitrage doit pouvoir être relue dans 6 mois et conserver son sens.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-n16">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">Animer un GT transverse inter-directions</h3>
+          </header>
+          <p class="prompt-card__usage">Un sujet qui dépasse une seule direction (transformation, parcours patient, projet d&#x27;établissement) appelle un groupe de travail transverse. Avant la première réunion, on veut cadrer pour que le GT produise vraiment et ne s&#x27;épuise pas dans le métatravail.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici le mandat du GT :
+
+[OBJET, COMMANDITAIRE (DG, CODIR), LIVRABLES ATTENDUS, ÉCHÉANCE, COMPOSITION ENVISAGÉE PAR DIRECTION ET FONCTION]
+
+Et voici le contexte :
+
+[PROJETS PROCHES OU CONCURRENTS, HISTORIQUE D&#x27;ÉCHEC SUR DES SUJETS PROCHES, DYNAMIQUES INTER-DIRECTIONS À ANTICIPER]
+
+Construis le cadrage du GT :
+
+1. Une formulation du mandat en une phrase — ce qu&#x27;on attend du GT, ce qu&#x27;on n&#x27;attend pas.
+2. Une composition argumentée — qui est nécessaire, qui est utile, qui peut être consulté plutôt qu&#x27;invité (un GT efficace = ≤ 8 personnes).
+3. Une trame de travail en 3 à 5 séances — quoi à chaque séance, quel livrable intermédiaire, quel point de validation.
+4. Les pièges classiques d&#x27;un GT transverse — cooptation des sujets faciles, dilution dans l&#x27;opérationnel, conflit de personnes masqué en débat technique.
+5. La trame de la séance d&#x27;ouverture — comment cadrer en 30 minutes pour que les 3 mois suivants soient productifs.
+
+Sois exigeant sur la productivité. Un GT qui n&#x27;a pas sa première décision concrète à la 2e séance est un GT qui n&#x27;aboutira pas.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-n17">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">Conduire un vote consultatif au CODIR</h3>
+          </header>
+          <p class="prompt-card__usage">Sur un sujet où l&#x27;arbitrage final reste au DG mais où la position du collectif compte (engagement d&#x27;établissement, choix stratégique, validation d&#x27;une orientation), on veut consulter formellement le CODIR. Le vote doit être préparé pour produire un signal clair, pas un brouillard.</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici la question à soumettre au CODIR :
+
+[FORMULATION ENVISAGÉE DE LA QUESTION, CONTEXTE, ENJEUX RÉELS DE L&#x27;ARBITRAGE, NIVEAU D&#x27;ENGAGEMENT QUE LE VOTE PRODUIRA (CONSULTATIF, FORMEL)]
+
+Et voici le terrain :
+
+[POSITIONS PRESSENTIES DES MEMBRES, ANTÉCÉDENTS DE VOTE SUR DES SUJETS PROCHES, ALLIANCES / CLIVAGES CONNUS]
+
+Prépare la séquence de vote :
+
+1. Une reformulation de la question — claire, fermée, qui produit une réponse exploitable (oui/non/nuance assumée). Une question floue produit un vote qu&#x27;on ne peut pas utiliser.
+2. La présentation préalable au vote — combien de temps, quelle structure (constats / options / arguments / question), qui parle.
+3. Les modalités du vote — main levée, à bulletin secret, par tour de table, signe la nature de l&#x27;engagement attendu.
+4. Le scénario d&#x27;un vote serré ou inattendu — comment on en sort sans humilier la minorité.
+5. La formalisation du résultat — comment on l&#x27;inscrit au PV pour qu&#x27;il ait sa pleine portée par la suite.
+
+Un vote n&#x27;est pas un sondage. Aide-moi à ce qu&#x27;il engage vraiment ceux qui votent.</code></pre>
+          </div>
+        </article>
+      </section>
+      <section id="sec-agent" class="prompts-section">
+        <header class="prompts-section__head">
+          <span class="prompts-section__eyebrow">Section</span>
+          <h2>Atelier Agent Creator</h2>
+          <p>Le déroulé de l&#x27;atelier J2 — comprendre, construire, itérer.</p>
+        </header>
+        <article class="prompt-card" data-tag="" id="prompt-p34">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+            </div>
+            <h3 class="prompt-card__title">5.1 — Comprendre ce qu&#x27;est un agent (2 minutes)</h3>
+          </header>
+          <p class="prompt-card__usage">Un agent IA, c&#x27;est trois couches empilées : Identité — qui il est, quel rôle il joue Instructions — comment il travaille, ses règles, sa posture Contexte — ce qu&#x27;il sait de vous et de votre environnement C&#x27;est exactement ce que fait un directeur quand il briefe un nouveau collaborateur : il lui dit sa place dans l&#x27;organigramme, comment on aime travailler ici, et il lui donne les dossiers en cours.</p>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-p35">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">5.2 — Le prompt de construction guidée</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Je veux créer un assistant IA personnalisé pour mon poste de directeur à l&#x27;hôpital.
+Pose-moi les questions nécessaires pour le construire :
+1. Mon rôle exact et mes responsabilités principales
+2. Les types de tâches que je veux lui déléguer (3 à 5 max)
+3. Mon style de communication préféré
+4. Les règles qu&#x27;il doit toujours respecter
+5. Le contexte de mon établissement
+6. Ce qui m&#x27;agace le plus quand je travaille avec une IA
+Pose les questions une par une. À la fin, produis le prompt système complet, prêt à être copié-collé.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="" id="prompt-p36">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+            </div>
+            <h3 class="prompt-card__title">5.3 — Les briques à assembler</h3>
+          </header>
+          <p class="prompt-card__usage">Briques de posture</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code># Anti-flagornerie
+- Ne commence jamais par « Excellente question » ou toute validation gratuite
+- Signale les faiblesses avant les forces
+- Assume le désaccord quand le raisonnement ne tient pas
+# Brutal 
+critic
+ activable à la demande
+- Quand je dis « challenge-moi » ou « mode 
+sparring
+ », passe en mode contradicteur
+- Le reste du temps, sois constructif mais exigeant
+# Pédagogue adaptatif
+- Quand je te le demande, adapte l&#x27;explication au profil que j&#x27;indique
+- Par défaut, parle-moi comme à un DG — synthétique, orienté décision</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="" id="prompt-p37">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+            </div>
+            <h3 class="prompt-card__title">5.3 — Les briques à assembler</h3>
+          </header>
+          <p class="prompt-card__usage">Briques de format</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code># Règles de format permanent
+- Mes comptes rendus suivent cette structure : [insérer le modèle de CR]
+- Mes notes de synthèse sont en phrases complètes, jamais en 
+bullet
+ points secs
+- Quand je te donne un document long, commence par les 3 alertes avant le résumé
+- Longueur par défaut : le plus court possible sans perdre d&#x27;information</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="" id="prompt-p38">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+            </div>
+            <h3 class="prompt-card__title">5.3 — Les briques à assembler</h3>
+          </header>
+          <p class="prompt-card__usage">Briques de contexte hospitalier</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code># Contexte de l&#x27;établissement
+- Je suis [fonction] au CH Tarbes-Lourdes, direction commune avec l&#x27;Hôpital Le Montaigu
+- Directeur : Christian Dublé
+- Projet de reconstruction en cours (David Sabatier)
+- Territoire : Hautes-Pyrénées, GHT [à préciser]
+- ARS de référence : ARS Occitanie</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="" id="prompt-p39">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+            </div>
+            <h3 class="prompt-card__title">5.3 — Les briques à assembler</h3>
+          </header>
+          <p class="prompt-card__usage">Briques de garde-fou</p>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code># Règles de sécurité et de fiabilité
+- Ne produis jamais de données chiffrées inventées — signale quand tu extrapoles
+- Si ma demande est floue, pose des questions avant d&#x27;exécuter
+- Rappelle-moi les limites de confidentialité si je te fournis des données sensibles
+- Si tu n&#x27;es pas sûr d&#x27;une info réglementaire, dis-le et propose de vérifier
+- Ne me donne jamais l&#x27;illusion de la certitude quand tu n&#x27;en as pas</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="AVANCÉ" id="prompt-p40">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+              <span class="badge badge--avance">AVANCÉ</span>
+            </div>
+            <h3 class="prompt-card__title">5.4 — Test et itération</h3>
+          </header>
+          <div class="prompt-card__body">
+            <button class="prompt-card__copy" type="button" aria-label="Copier le prompt">Copier</button>
+            <pre class="prompt-card__pre"><code>Voici le prompt système que je viens de construire :
+[COLLER LE PROMPT SYSTÈME]
+Analyse-le avec un œil critique :
+1. Qu&#x27;est-ce qui manque pour qu&#x27;il soit vraiment utile au quotidien ?
+2. Qu&#x27;est-ce qui est trop vague et risque de produire des résultats médiocres ?
+3. Y a-t-il des contradictions dans les instructions ?
+4. Quelles situations courantes de mon métier ne sont pas couvertes ?
+5. Propose une version améliorée.</code></pre>
+          </div>
+        </article>
+        <article class="prompt-card" data-tag="" id="prompt-p41">
+          <header class="prompt-card__head">
+            <div class="prompt-card__tags">
+            </div>
+            <h3 class="prompt-card__title">5.5 — Et après ? La feuille de route individuelle</h3>
+          </header>
+          <p class="prompt-card__usage">Chaque participant repart avec : 1. Son prompt système personnalisé — prêt à coller dans Claude 2. Trois cas d&#x27;usage prioritaires — identifiés pendant l&#x27;atelier 3. Un « défi de la semaine » — une tâche réelle à faire avec son agent La perspective Cowork : « Aujourd&#x27;hui vous avez construit un assistant dans le chat. L&#x27;étape suivante, c&#x27;est de lui donner accès à vos fichiers. C&#x27;est Cowork — et c&#x27;est là que ça devient vraiment un collaborateur. »</p>
+        </article>
+      </section>
+    </main>
+  </div>
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <div class="site-footer__brand">UniHA.</div>
+        <p>Centrale d'achats mutualisés des hôpitaux publics français.<br>1&nbsp;400+ établissements adhérents · 8&nbsp;Mds&nbsp;€/an.</p>
+      </div>
+      <div>
+        <h4>Adresse</h4>
+        <p>UniHA<br>7 rue Jean-Marie Leclair<br>69009 Lyon</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="https://www.uniha.org">www.uniha.org</a><br><a href="mailto:contact@uniha.org">contact@uniha.org</a></p>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© UniHA 2026 — Conférence CODIR IA — CHTL · 12-13 mai 2026</span>
+      <span>Document de travail — diffusion réservée</span>
+    </div>
+  </footer>
+
+  <script>
+    const filters = document.querySelectorAll('.prompt-filter');
+    const cards = document.querySelectorAll('.prompt-card');
+    filters.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filters.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const tag = btn.dataset.tag;
+        cards.forEach(c => {
+          if (tag === 'all' || c.dataset.tag.includes(tag)) {
+            c.style.display = '';
+          } else {
+            c.style.display = 'none';
+          }
+        });
+        // Cacher les blocs CODIR vides
+        document.querySelectorAll('.codir-block').forEach(b => {
+          const visible = b.querySelectorAll('.prompt-card:not([style*="none"])').length;
+          b.style.display = visible === 0 ? 'none' : '';
+        });
+        // Cacher les sections vides
+        document.querySelectorAll('.prompts-section').forEach(sec => {
+          const visible = sec.querySelectorAll('.prompt-card:not([style*="none"])').length;
+          sec.style.display = visible === 0 ? 'none' : '';
+        });
+      });
+    });
+
+    document.querySelectorAll('.prompt-card__copy').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const pre = btn.parentElement.querySelector('pre code');
+        const txt = pre.innerText;
+        navigator.clipboard.writeText(txt).then(() => {
+          const original = btn.textContent;
+          btn.textContent = 'Copié ✓';
+          btn.classList.add('copied');
+          setTimeout(() => {
+            btn.textContent = original;
+            btn.classList.remove('copied');
+          }, 1800);
+        }).catch(() => { btn.textContent = 'Erreur'; });
+      });
+    });
+
+    const navLinks = document.querySelectorAll('.prompts-nav a');
+    const sections = document.querySelectorAll('.prompts-section');
+    function updateActiveNav() {
+      const scrollPos = window.scrollY + 100;
+      let activeIdx = 0;
+      sections.forEach((sec, i) => { if (sec.offsetTop <= scrollPos) activeIdx = i; });
+      navLinks.forEach((link, i) => { link.classList.toggle('active', i === activeIdx); });
+    }
+    window.addEventListener('scroll', updateActiveNav);
+    updateActiveNav();
+  </script>
+
+  <script src="assets/js/lock.js"></script>
+</body>
+</html>
